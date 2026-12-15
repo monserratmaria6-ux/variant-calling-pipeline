@@ -1,0 +1,9 @@
+name: varcall
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  - bwa=0.7.19
+  - samtools=1.25
+  - bcftools=1.25
+  - snpeff

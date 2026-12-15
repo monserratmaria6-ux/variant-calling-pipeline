@@ -1,0 +1,9 @@
+test_data/
+results/
+logs/
+*.bam
+*.bai
+*.vcf.gz
+*.tbi
+*.csi
+nohup.out

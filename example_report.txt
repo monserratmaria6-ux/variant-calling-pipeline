@@ -1,0 +1,20 @@
+INFORME DE VARIANTES - muestra sample1
+Generado: 2026-12-15 14:41:02
+
+Número total de variantes detectadas:        17637
+Variantes con QUAL >= 20:                 4892
+Variantes con DP >= 5:                  123
+Variantes en homocigosis:                    16760
+Variantes en heterocigosis:                  877
+
+Variantes por impacto (el más severo de cada variante):
+  HIGH:      173
+  MODERATE:  3867
+  LOW:       4290
+  MODIFIER:  9307
+
+Información adicional:
+  Variantes que pasan QUAL >= 20 y DP >= 5 a la vez: 93
+
+Notas: cada conteo se calcula sobre el VCF anotado completo, de forma independiente.
+DP es el de la muestra (FORMAT/DP).
